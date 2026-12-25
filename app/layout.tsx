@@ -3,6 +3,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: "Merry Christmas Gift",
+  icons: { icon: "/favicon.svg" },
   description: "Open the gift, answer three tiny questions, and get your personalized Christmas wish card.",
 };
 
