@@ -1,19 +1,51 @@
 # Merry Christmas Gift
 
-A cute, sticker-style Merry Christmas wish website.
+A cute sticker-style Christmas gift site. Open the gift, answer three tiny questions, and get a personalized wish card.
 
-## How it works
+**Live:** https://merrychristmas.uditshroti.in
 
-- Add a name to personalize it
-- Tap the big gift to open it with confetti
-- Answer 3 playful questions - how nice you were, your Christmas mood, and your biggest wish
-- Get a personalized wish card with snowman and reindeer stickers
-- Pick a surprise mini gift for a coupon, and copy the wish to send it to someone
+## Features
 
-## Run it yourself
+- Tap the gift and the lid pops open with confetti
+- Add a name first to personalize the wish
+- Three playful questions: how nice you were, your Christmas mood, and your biggest wish
+- Personalized wish card woven from your answers, with snowman and reindeer stickers
+- Pick-a-gift surprise coupon
+- Copy-the-wish button to send it to someone
 
-It is a single static page. Open `index.html` in a browser, or deploy the folder to any static host like Vercel.
+## Tech stack
 
-## Built by
+- Next.js 14 (App Router)
+- React 18 + TypeScript
+- Tailwind CSS
 
-Udit Shroti - https://uditshroti.in
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:3000.
+
+## Build
+
+```bash
+npm run build
+npm start
+```
+
+## Project structure
+
+```text
+app/            Layout, page and global styles
+components/     React components (AppShell boots the app)
+lib/            App markup and client logic
+public/         Static assets
+```
+
+## Deploy
+
+Hosted on Vercel, connected to this GitHub repository. Every push to `main` deploys automatically.
+
+Made by [Udit Shroti](https://uditshroti.in).
